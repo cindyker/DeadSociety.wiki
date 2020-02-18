@@ -7,6 +7,8 @@
 
 - Players can get a water infection if they drink an infected water bottle. The player will die from infection on consumption. Infected water bottles become infected when filling an empty water bottle from an infected water source. Also, players are able to filter Infected Water Bottles into a cauldron.
 
+- Infected Water sources are still water blocks.
+
 # Disease Types
 
 - NONE
