@@ -24,6 +24,7 @@
     
 ###  knife:
     Used to skin animals, perform an amputation cut the meat or a rope."
+    You need to sneak while using the knife.
     
 ### guts:
      While using, walkers will not be able to target you based on the customized rate."
