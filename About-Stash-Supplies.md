@@ -34,5 +34,5 @@ There will be an option when opening the Stash GUI allowing you to create your o
 
 2) When opening Stash List, there will be displayed all your Stash Supplies with their #Id. If you select a Stash Supply, you will be able to manage it.
 
-#Modifying Categories
+## Modifying Categories
 Currently this requires you to very carefully modify the stashes.yml
